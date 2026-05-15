@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-local-token-usage"
+version = "0.1.0"
+description = "Audit token usage from local Codex session archives."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "ROG" }
+]
+license = { text = "MIT" }
+keywords = ["codex", "token", "usage", "audit", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.scripts]
+codex-local-token-usage = "codex_local_token_usage.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
